@@ -1,0 +1,26 @@
+id,name,vat,street,zip,city,phone,email
+parguela_c001,Distribuciones Atlántico S.L.,ESB36218774,Rúa do Príncipe 10,36202,Vigo,986 555 201,admin@atlantico.example
+parguela_c002,Talleres Lagoa S.L.,ESB36334100,Avda. de Madrid 112,36214,Vigo,986555202,compras@lagoa.example
+parguela_c003,Academia Castelao S.Coop.,ESF36407658,"Rúa Urzaiz 54, 2º",36201,Vigo,+34 986 555 203,secretaria@academiacastelao.example
+parguela_c004,Clínica Dental Miramar S.L.,ESB15288434,Rúa Real 21,15003,A Coruña,981 555 204,recepcion@miramar.example
+parguela_c005,Ferretería O Castro,ES35123456H,Rúa Torrecedeira 8,36208,Vigo,986 555 205,ocastro@correo.example
+parguela_c006,Tecnologias do Minho Lda.,PT512345678,Rua de São Bento 77,4900-321,Viana do Castelo,+351 258 555 206,geral@minho.example
+parguela_c007,Hotel Ría de Arousa S.A.,ESA36512986,Avda. da Mariña 3,36600,Vilagarcía de Arousa,986 555 207,direccion@hotelria.example
+parguela_c008,Concello de Moaña,ESP3602900G,Praza do Concello 1,36950,Moaña,986 555 208,informatica@moana.example
+parguela_k001,Lucía Pereira Lago,ESB36218774,Rúa do Príncipe 10,36202,Vigo,986 555 211,lucia@atlantico.example
+parguela_k002,Brais Otero Sanmartín,ESB36218774,Rúa do Príncipe 10,36202,Vigo,986 555 212,brais@atlantico.example
+parguela_k003,Antonio Lagoa Rial,ESB36334100,Avda. de Madrid 112,36214,Vigo,986 555 213,antonio@lagoa.example
+parguela_k004,Uxía Fernández Costas,ESF36407658,"Rúa Urzaiz 54, 2º",36201,Vigo,986 555 214,direccion@academiacastelao.example
+parguela_k005,Martín Rey Iglesias,ESF36407658,"Rúa Urzaiz 54, 2º",36201,Vigo,986 555 215,tic@academiacastelao.example
+parguela_k006,Carmen Souto Vidal,ESB15288434,Rúa Real 21,15003,A Coruña,981 555 216,carmen@miramar.example
+parguela_k007,João Ferreira Santos,PT512345678,Rua de São Bento 77,4900-321,Viana do Castelo,+351 258 555 217,joao@minho.example
+parguela_k008,Noa Barreiro Lois,ESA36512986,Avda. da Mariña 3,36600,Vilagarcía de Arousa,986 555 218,noa@hotelria.example
+parguela_k009,Xoán Abal Prieto,ESP3602900G,Praza do Concello 1,36950,Moaña,986 555 219,xabal@moana.example
+parguela_k010,Sergio Docampo Mariño,ESA15612047,"Polígono do Tambre, Vía Pasteur 12",15890,Santiago de Compostela,981 555 311,sdocampo@infodist.example
+parguela_k011,Iria Vázquez Pena,ESB36720191,"Rúa Colón 26, 4º",36201,Vigo,986 555 312,iria@licatlantico.example
+parguela_k012,Pablo Nieto Garrido,ESB36803450,Rúa Gran Vía 150,36211,Vigo,986 555 313,pnieto@televigo.example
+parguela_p001,Infodistribución Galicia S.A.,ESA15612047,"Polígono do Tambre, Vía Pasteur 12",15890,Santiago de Compostela,981 555 301,pedidos@infodist.example
+parguela_p002,Licencias Atlántico S.L.,ESB36720191,"Rúa Colón 26, 4º",36201,Vigo,986 555 302,ventas@licatlantico.example
+parguela_p003,Telecomunicaciones Vigo S.L.,ESB36803450,Rúa Gran Vía 150,36211,Vigo,986 555 303,empresas@televigo.example
+parguela_p004,Marta Gómez Fernández,ES36987654C,"Rúa Policarpo Sanz 15, 3º",36202,Vigo,986 555 304,marta@gomezasesoria.example
+parguela_p005,Inmobiliaria Bouzas S.L.,ESB36911220,Avda. de Beiramar 60,36208,Vigo,986 555 305,alquileres@bouzas.example

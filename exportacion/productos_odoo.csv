@@ -1,0 +1,15 @@
+id,name,default_code,list_price,standard_price,type
+parguela_prod_ed_001,"Manual técnico ""Redes para pymes"" (impreso)",ED-001,25.0,14.0,consu
+parguela_prod_hw_001,"Portátil Pro 14""",HW-001,899.0,640.0,consu
+parguela_prod_hw_002,"Portátil Básico 15""",HW-002,549.0,390.0,consu
+parguela_prod_hw_003,"Monitor 27"" QHD",HW-003,279.0,185.0,consu
+parguela_prod_hw_004,Teclado y ratón inalámbricos,HW-004,39.9,21.5,consu
+parguela_prod_hw_005,Disco SSD 1 TB,HW-005,89.0,58.0,consu
+parguela_prod_hw_006,Router wifi 6 profesional,HW-006,159.0,104.0,consu
+parguela_prod_hw_007,Cable de red Cat6 (3 m),HW-007,4.5,1.2,consu
+parguela_prod_kit_001,Pack puesto de trabajo,KIT-001,1199.0,0.0,combo
+parguela_prod_sv_001,Hora de soporte técnico,SV-001,40.0,0.0,service
+parguela_prod_sv_002,Instalación y configuración de equipo,SV-002,65.0,0.0,service
+parguela_prod_sv_003,Mantenimiento informático mensual,SV-003,120.0,0.0,service
+parguela_prod_sw_001,Licencia antivirus empresa (1 año),SW-001,45.0,28.0,service
+parguela_prod_sw_002,Licencia ofimática en la nube (1 año),SW-002,126.0,99.0,service
