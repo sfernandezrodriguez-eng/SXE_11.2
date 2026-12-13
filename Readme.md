@@ -107,7 +107,7 @@ Ficheros preparados y guardados en `importacion/` con IDs externos, importados e
 ![Lista de facturas emitidas F2026-0101 a F2026-0106](imagenes/Captura%20de%20pantalla%202026-12-13%20185517.png)
 
 - **Factura en PDF (`F2026-0101`):**
-[PDF F2026-0101](capturas/factura.pdf)
+[PDF F2026-0101](imagenes/factura.pdf)
 
 ![Factura en PDF F2026-0101](imagenes/Captura%20de%20pantalla%202026-12-13%20225251.png)
 
